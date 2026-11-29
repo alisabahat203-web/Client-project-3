@@ -1,0 +1,433 @@
+<!-- ═══════════════════════════════════════════════════════════════════════════
+     HRIDYA COLLECTION · about.html  (About & Story — linked from the navbar)
+     Assets used here:
+       assets/img/founder.jpg   → owner portrait, 3:4, soft window light  (MAIN)
+       assets/img/studio-1.jpg  → folded velvet stacks on a table
+       assets/img/studio-2.jpg  → hands checking embroidery / packing
+       assets/img/studio-3.jpg  → parcels ready to ship
+       assets/img/teal|wine|navy|black.jpg → reused product photos
+       assets/vid/about-reel.mp4 (optional) → slow pan of the workspace, no audio.
+         Kling/Veo prompt: "Slow cinematic dolly across neatly folded velvet suit
+         stacks on a wooden table, warm daylight from a window, hands smoothing
+         fabric and folding a dupatta, dust motes in the light, calm artisan
+         mood, photorealistic, no text." 8 s, 1280 px, under 3 MB.
+       Until studio photos exist, the gallery falls back to product photos.
+     ═══════════════════════════════════════════════════════════════════════ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About & Story — Hridya Collection | Nurpur, Kangra H.P.</title>
+<meta name="description" content="The story of Hridya Collection — an online showroom from Nurpur, Kangra (H.P.) curating hand-finished velvet ethnic wear, quality-checked piece by piece and delivered free across India.">
+<meta property="og:title" content="About Hridya Collection — Fashions You Define">
+<meta property="og:image" content="assets/img/founder.jpg">
+<meta name="theme-color" content="#FF2E7E">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23FF2E7E'/><text x='50' y='72' font-size='62' text-anchor='middle' font-family='Georgia' font-style='italic' fill='white'>H</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--pink:#FF2E7E;--pink-deep:#C2185B;--berry:#3D0A22;--berry2:#571033;--amber:#FFAA00;--success:#1FAA53;
+--paper:#FFFDF9;--ink:#2A1220;--muted:#8A6F7C;
+--pink-soft:color-mix(in srgb,var(--pink) 38%,#fff);--blush:color-mix(in srgb,var(--pink) 7%,#FFFDF9);--blush2:color-mix(in srgb,var(--pink) 14%,#FFFDF9);
+--serif:'Playfair Display',serif;--sans:'Poppins',sans-serif;--mono:'Space Mono',monospace;--r:22px;--shadow:0 24px 60px -22px rgba(194,24,91,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-padding-top:96px}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);overflow-x:hidden;line-height:1.65;scrollbar-color:var(--pink) var(--blush2);scrollbar-width:thin}
+body::-webkit-scrollbar{width:12px}body::-webkit-scrollbar-track{background:var(--blush)}
+body::-webkit-scrollbar-thumb{background:linear-gradient(var(--pink-deep),var(--pink));border-radius:10px;border:3px solid var(--blush)}
+body::-webkit-scrollbar-thumb:hover{background:var(--pink-deep)}
+img,video{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}ul{list-style:none}button{font-family:inherit;cursor:pointer}
+::selection{background:var(--pink);color:#fff}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+h1,h2,h3,.serif{font-family:var(--serif);line-height:1.14;font-weight:600}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+section{padding:105px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:var(--pink-deep);font-weight:700}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--pink)}
+.sec-title{font-size:clamp(2rem,4.6vw,3.3rem);margin:.6rem 0 1rem}
+.sec-title em{font-style:italic;background:linear-gradient(100deg,var(--pink-deep),var(--pink),var(--pink-soft));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{color:var(--muted);max-width:600px}
+.blush{background:var(--blush)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:1rem 2rem;border-radius:60px;font-weight:600;font-size:.9rem;border:2px solid transparent;transition:.3s}
+.btn-pink{background:linear-gradient(120deg,var(--pink-deep),var(--pink) 55%,var(--pink-soft));color:#fff;box-shadow:0 14px 34px -10px color-mix(in srgb,var(--pink) 60%,transparent)}
+.btn-pink:hover{transform:translateY(-3px)}
+.btn-ghost{border-color:color-mix(in srgb,var(--pink) 55%,#fff);color:var(--pink-deep);background:#fff}
+.btn-ghost:hover{background:var(--blush);transform:translateY(-3px)}
+.btn-wa{background:var(--success);color:#fff}.btn-wa:hover{transform:translateY(-3px)}
+.btn-sm{padding:.65rem 1.3rem;font-size:.8rem}
+#progress{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--pink-deep),var(--pink),var(--amber));transform-origin:0 50%;transform:scaleX(0);z-index:1500}
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:1600;display:none;border-radius:50%}
+.cursor-dot{width:8px;height:8px;background:var(--pink)}
+.cursor-ring{width:38px;height:38px;border:2px solid color-mix(in srgb,var(--pink) 70%,#fff);transition:width .25s,height .25s,opacity .25s}
+.cursor-ring.grow{width:62px;height:62px;opacity:.55}
+@media (pointer:fine) and (prefers-reduced-motion:no-preference){body,a,button,.tilt{cursor:none}.cursor-dot,.cursor-ring{display:block}}
+.topbar{background:linear-gradient(90deg,var(--pink-deep),var(--pink) 60%,#FF6F91);color:#fff;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:.55rem 1rem}
+.topbar a{color:#fff;font-weight:700;border-bottom:1px dotted rgba(255,255,255,.8)}
+header{position:sticky;top:0;z-index:1000;background:rgba(255,253,249,.86);backdrop-filter:blur(14px);transition:.35s}
+header.scrolled{box-shadow:0 10px 40px -14px rgba(194,24,91,.25);border-bottom:1px solid var(--blush2)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0;gap:1rem}
+.brand{font-family:var(--serif);font-size:1.4rem;font-weight:700;display:flex;align-items:center;gap:.55rem}
+.brand b{color:var(--pink);font-style:italic;font-size:1.9rem;line-height:1}
+.brand small{display:block;font-family:var(--mono);font-size:.52rem;letter-spacing:.32em;text-transform:uppercase;color:var(--pink-deep)}
+.nav-links{display:flex;gap:1.25rem;align-items:center}
+.nav-link{font-family:var(--mono);font-size:.67rem;letter-spacing:.1em;text-transform:uppercase;padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+.nav-link:hover{color:var(--pink-deep);border-bottom-color:var(--pink)}
+.nav-link.active{color:var(--pink-deep);font-weight:700;border-bottom-color:var(--pink)}
+.burger{display:none;background:var(--pink);border:0;color:#fff;width:44px;height:44px;border-radius:12px;font-size:1.1rem;z-index:1201}
+#mobileMenu{position:fixed;inset:0;background:linear-gradient(160deg,var(--berry),var(--berry2));z-index:1200;display:flex;flex-direction:column;justify-content:center;padding:8%;gap:.2rem;clip-path:circle(0 at calc(100% - 44px) 40px);transition:clip-path .7s cubic-bezier(.7,0,.3,1);visibility:hidden;overflow-y:auto}
+#mobileMenu.open{clip-path:circle(150% at calc(100% - 44px) 40px);visibility:visible}
+#mobileMenu a{font-family:var(--serif);font-size:clamp(1.4rem,5.6vw,2.2rem);color:#FFE3EE;padding:.35rem 0;border-bottom:1px solid rgba(255,46,126,.25);display:flex;justify-content:space-between;align-items:center}
+#mobileMenu a i{font-size:.95rem;color:var(--pink-soft)}
+.mm-social{display:flex;gap:1.1rem;margin-top:1.4rem}.mm-social a{border:0;font-size:1.3rem}
+/* hero */
+#top{padding:120px 0 90px;background:
+radial-gradient(60% 70% at 85% 15%,color-mix(in srgb,var(--pink) 16%,transparent),transparent 65%),
+radial-gradient(50% 60% at 10% 85%,color-mix(in srgb,var(--amber) 14%,transparent),transparent 60%),var(--paper);overflow:hidden}
+.ab-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:3.4rem;align-items:center}
+.ab-hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin:1rem 0 1.2rem}
+.ab-hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--pink-deep),var(--pink),var(--pink-soft));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ab-hero p{color:var(--muted);max-width:520px}
+.portrait{position:relative}
+.portrait .frame{border-radius:26px;overflow:hidden;border:4px solid #fff;box-shadow:0 40px 90px -26px rgba(194,24,91,.5);aspect-ratio:3/4;transform:rotate(2deg)}
+.portrait .frame img{width:100%;height:100%;object-fit:cover}
+.portrait .sig{position:absolute;left:-16px;bottom:-18px;background:#fff;border:2px solid var(--pink);border-radius:14px;padding:.8rem 1.1rem;box-shadow:6px 6px 0 var(--pink-soft);transform:rotate(-3deg)}
+.portrait .sig b{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--pink-deep);display:block}
+.portrait .sig small{font-family:var(--mono);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.portrait .badge{position:absolute;right:-10px;top:-16px;background:linear-gradient(120deg,var(--amber),#FFD37A);color:#4A2A00;font-family:var(--mono);font-weight:700;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;padding:.5rem .9rem;border-radius:10px;transform:rotate(4deg);box-shadow:0 10px 24px -10px rgba(255,170,0,.8)}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+/* marquee */
+.marquee{background:linear-gradient(90deg,var(--pink-deep),var(--pink) 55%,#FF6F91);padding:.85rem 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:3rem;animation:mq 26s linear infinite}
+.marquee-track span{font-family:var(--serif);font-style:italic;color:#fff;font-size:1.02rem;display:inline-flex;gap:3rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.4rem;align-items:start}
+.story-copy p{color:var(--muted);margin-bottom:1.1rem;font-size:.95rem}
+.pull{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--pink-deep);border-left:3px solid var(--pink);padding-left:1.2rem;margin:1.8rem 0}
+.story-media{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;border:4px solid #fff;box-shadow:var(--shadow)}
+.story-media video,.story-media img{width:100%;height:100%;object-fit:cover}
+.story-tag{position:absolute;left:1rem;bottom:1rem;background:#fff;color:var(--pink-deep);font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:.55rem .9rem;border-radius:30px;border:1.5px solid var(--pink)}
+/* timeline */
+#line{background:var(--berry);color:#FFE3EE;overflow:hidden}
+#line .eyebrow{color:var(--pink-soft)}#line .eyebrow::before{background:var(--pink-soft)}
+#line .sec-sub{color:#D9A8BE}
+.tl{margin-top:3rem;position:relative;display:grid;gap:1.4rem}
+.tl::before{content:"";position:absolute;left:26px;top:8px;bottom:8px;width:2px;background:rgba(255,143,184,.3)}
+.tl-fill{position:absolute;left:26px;top:8px;width:2px;background:linear-gradient(var(--pink),var(--amber));height:0;z-index:1}
+.tl-item{position:relative;padding-left:76px}
+.tl-item .dot{position:absolute;left:16px;top:6px;width:22px;height:22px;border-radius:50%;background:var(--berry2);border:2px solid var(--pink-soft);display:grid;place-items:center;font-size:.55rem;color:var(--pink-soft);z-index:2}
+.tl-item h3{color:#fff;font-size:1.3rem;margin-bottom:.3rem}
+.tl-item p{color:#D9A8BE;font-size:.88rem;max-width:640px}
+.tl-item small{font-family:var(--mono);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink-soft)}
+/* values */
+.val-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
+.val{background:#fff;border:1.5px solid var(--blush2);border-radius:var(--r);padding:2rem 1.6rem;box-shadow:var(--shadow);transition:.35s}
+.val:hover{transform:translateY(-8px);border-color:var(--pink-soft)}
+.val i{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,var(--pink-deep),var(--pink));color:#fff;font-size:1.1rem;margin-bottom:1rem}
+.val h3{font-size:1.15rem;margin-bottom:.4rem}
+.val p{font-size:.83rem;color:var(--muted)}
+/* promise */
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.check-list{display:grid;gap:.9rem;margin-top:1.6rem}
+.check{display:flex;gap:.9rem;align-items:flex-start;background:#fff;border:1.5px solid var(--blush2);border-radius:16px;padding:1rem 1.2rem}
+.check i{color:var(--success);margin-top:.2rem}
+.check b{display:block;font-size:.95rem}
+.check span{font-size:.82rem;color:var(--muted)}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:3rem}
+.gal a{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;border:3px solid #fff;box-shadow:var(--shadow);display:block;transform-style:preserve-3d}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.gal a:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(61,10,34,.85));color:#fff;font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;padding:1.6rem .8rem .7rem}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.num{background:#fff;border:1.5px solid var(--blush2);border-radius:var(--r);padding:2rem 1.2rem;text-align:center;box-shadow:var(--shadow)}
+.num b{font-family:var(--serif);font-size:2.5rem;color:var(--pink-deep);display:block}
+.num span{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+/* cta */
+#talk{background:var(--berry);color:#FFE3EE;text-align:center}
+#talk .eyebrow{color:var(--pink-soft);justify-content:center}#talk .eyebrow::before{background:var(--pink-soft)}
+#talk .sec-sub{color:#D9A8BE;margin-inline:auto}
+.cta-row{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+footer{background:var(--berry2);color:#D9A8BE;padding:60px 0 0;border-top:3px solid var(--pink)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:2.6rem;padding-bottom:2.6rem}
+footer h4{font-family:var(--mono);color:var(--pink-soft);font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;margin-bottom:1rem}
+footer p{font-size:.82rem}
+.foot-links li{margin:.5rem 0}.foot-links a{font-size:.8rem;transition:.25s}.foot-links a:hover{color:#fff;padding-left:.4rem}
+.foot-social{display:flex;gap:.7rem;margin-top:1.2rem}
+.foot-social a{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,143,184,.5);display:grid;place-items:center;color:#FFD9E8;transition:.25s}
+.foot-social a:hover{background:var(--pink);color:#fff;border-color:var(--pink);transform:translateY(-4px)}
+.foot-bottom{border-top:1px solid rgba(255,143,184,.25);padding:1.2rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:1100;width:58px;height:58px;border-radius:50%;background:var(--success);color:#fff;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 16px 40px -8px rgba(31,170,83,.6);transition:.25s}
+.wa-float:hover{transform:scale(1.1)}
+#toTop{position:fixed;right:26px;bottom:92px;z-index:1100;width:46px;height:46px;border-radius:50%;border:2px solid var(--pink);background:#fff;color:var(--pink-deep);opacity:0;visibility:hidden;transition:.35s}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--pink);color:#fff}
+#shadeBtn{position:fixed;left:20px;bottom:20px;z-index:1100;width:52px;height:52px;border-radius:50%;border:2px solid var(--pink);background:#fff;color:var(--pink-deep);font-size:1.2rem;transition:.25s}
+#shadeBtn:hover{transform:rotate(25deg) scale(1.08)}
+#shadePanel{position:fixed;left:20px;bottom:84px;z-index:1100;background:#fff;border:2px solid var(--blush2);border-radius:18px;padding:1rem;box-shadow:var(--shadow);display:none;gap:.7rem}
+#shadePanel.open{display:flex}
+#shadePanel button{width:38px;height:38px;border-radius:50%;border:3px solid #fff;outline:2px solid var(--blush2);transition:.2s}
+#shadePanel button:hover{transform:scale(1.15)}
+#shadePanel button.on{outline-color:var(--ink)}
+#shadePanel small{position:absolute;top:-24px;left:4px;font-family:var(--mono);font-size:.54rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--pink-deep);background:#fff;padding:2px 8px;border-radius:8px;border:1px solid var(--blush2)}
+@media(max-width:1080px){.nav-links{display:none}.burger{display:block}.nav .btn{display:none}}
+@media(max-width:992px){.ab-hero,.story-grid,.promise{grid-template-columns:1fr;gap:2.6rem}
+.val-grid,.gal,.nums{grid-template-columns:repeat(2,1fr)}
+.foot-grid{grid-template-columns:1fr 1fr}
+.portrait{max-width:420px}}
+@media(max-width:640px){section{padding:76px 0}#top{padding:100px 0 70px}
+.val-grid,.nums{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr);gap:1rem}
+.foot-grid{grid-template-columns:1fr}.topbar{font-size:.58rem}
+.tl-item{padding-left:64px}.tl::before,.tl-fill{left:20px}.tl-item .dot{left:10px}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+
+<div class="topbar">DMs open 24×7 &nbsp;✦&nbsp; FREE Delivery All Over India &nbsp;✦&nbsp; <a data-tel href="tel:+918544725903">+91 85447 25903</a> &nbsp;✦&nbsp; <a data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener">@collectionhridya</a></div>
+
+<header id="header"><div class="wrap nav">
+<a href="index.html" class="brand"><b>H</b><span>Hridya Collection<small>Fashions You Define</small></span></a>
+<nav class="nav-links" aria-label="Main">
+<a class="nav-link" href="index.html#collections">Collections</a>
+<a class="nav-link" href="index.html#bestsellers">Shop</a>
+<a class="nav-link" href="index.html#wheel">3D Showroom</a>
+<a class="nav-link" href="index.html#quiz">Style Finder</a>
+<a class="nav-link active" href="about.html">About</a>
+<a class="nav-link" href="index.html#notes">Reviews</a>
+<a class="nav-link" href="index.html#sizes">Sizes</a>
+<a class="nav-link" href="index.html#contact">Contact</a>
+</nav>
+<a class="btn btn-pink btn-sm magnetic" data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Shop on IG</a>
+<button class="burger" id="burger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+</div></header>
+
+<div id="mobileMenu">
+<a href="index.html">Home <i class="fa-solid fa-arrow-right"></i></a>
+<a href="index.html#collections">Collections <i class="fa-solid fa-arrow-right"></i></a>
+<a href="index.html#bestsellers">Bestsellers <i class="fa-solid fa-arrow-right"></i></a>
+<a href="index.html#wheel">3D Showroom <i class="fa-solid fa-arrow-right"></i></a>
+<a href="index.html#quiz">Style Finder <i class="fa-solid fa-arrow-right"></i></a>
+<a href="about.html">About &amp; Story <i class="fa-solid fa-star"></i></a>
+<a href="index.html#sizes">Size Guide <i class="fa-solid fa-arrow-right"></i></a>
+<a href="index.html#contact">Contact <i class="fa-solid fa-arrow-right"></i></a>
+<div class="mm-social"><a data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a data-wa href="https://wa.me/918544725903" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a data-yt href="https://youtube.com/@hridyacollection" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a data-fb href="https://www.facebook.com/share/14zmB346dah/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></div>
+</div>
+
+<main>
+<section id="top"><div class="wrap ab-hero">
+<div>
+<span class="eyebrow" data-reveal>Our Story · Nurpur, Kangra H.P.</span>
+<h1 data-reveal data-delay=".1">A small town,<br>a <em>big wardrobe.</em></h1>
+<p data-reveal data-delay=".2">Hridya Collection began with one simple frustration: good velvet was either too far away or too expensive. So we built an online showroom instead of a shop — one where a woman in any town can see a beautiful set, ask a real person about it, and have it reach her door with delivery on us.</p>
+<p data-reveal data-delay=".25" style="margin-top:1rem">Everything we list is chosen by hand, checked by hand, and packed by hand. No warehouse of a thousand identical pieces. Just a tight, honest edit of velvet that we would wear ourselves.</p>
+<div class="hero-ctas" data-reveal data-delay=".3">
+<a class="btn btn-pink magnetic" data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Visit the Showroom</a>
+<a class="btn btn-wa magnetic" data-wa="Hi! I read your story and want to know more" href="https://wa.me/918544725903" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Say Hello</a>
+</div>
+</div>
+<div class="portrait" data-reveal data-delay=".15">
+<div class="frame"><img id="founderImg" src="assets/img/founder.jpg" alt="The founder of Hridya Collection at the studio in Nurpur" fetchpriority="high"></div>
+<span class="badge">Since Nurpur ✦</span>
+<div class="sig"><b>The hands behind Hridya</b><small>Nurpur · Kangra · Himachal</small></div>
+</div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+<span>Curated by hand ✦ Checked piece by piece ✦ Real photos before shipping ✦ Free delivery across India ✦ Dil se ✦</span>
+<span>Curated by hand ✦ Checked piece by piece ✦ Real photos before shipping ✦ Free delivery across India ✦ Dil se ✦</span>
+</div></div>
+
+<section id="story"><div class="wrap story-grid">
+<div class="story-copy">
+<span class="eyebrow" data-reveal>Why velvet, why us</span>
+<h2 class="sec-title" data-reveal>We sell <em>confidence,</em><br>not just cloth</h2>
+<p data-reveal>Velvet is unforgiving. Thin pile looks flat in photos, loose stitching shows at the neckline, and a badly cut bottom ruins the whole fall. That is exactly why we specialise in it — because when velvet is done right, nothing else in the wardrobe comes close.</p>
+<p class="pull" data-reveal>"If we wouldn't gift it to our own sister, it doesn't get listed."</p>
+<p data-reveal>So every set is opened, inspected under daylight, checked at the seams and the hem, and only then photographed. When you ask for a closer look, we send you the real piece — not a catalogue image. And when it ships, it ships free, whether you're in Himachal or Kanyakumari.</p>
+<p data-reveal>We're a small team, and we like it that way. You'll always talk to a person, never a bot. That's the whole business model: good fabric, honest photos, quick replies.</p>
+<div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem" data-reveal>
+<a class="btn btn-pink btn-sm magnetic" href="index.html#bestsellers">See the Bestsellers <i class="fa-solid fa-arrow-right"></i></a>
+<a class="btn btn-ghost btn-sm magnetic" data-yt href="https://youtube.com/@hridyacollection" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Watch Our Films</a>
+</div>
+</div>
+<div class="story-media" data-reveal data-delay=".1">
+<video data-lazy muted loop playsinline preload="none" poster="assets/img/wine.jpg"><source src="assets/vid/about-reel.mp4" type="video/mp4"></video>
+<span class="story-tag"><i class="fa-solid fa-scissors"></i> Inside the workspace</span>
+</div>
+</div></section>
+
+<section id="line"><div class="wrap">
+<span class="eyebrow" data-reveal>How a piece reaches you</span>
+<h2 class="sec-title" data-reveal>From our table <em>to your door</em></h2>
+<p class="sec-sub" data-reveal>Four steps, no shortcuts. Scroll and watch the line fill.</p>
+<div class="tl" id="tl">
+<div class="tl-fill" id="tlFill"></div>
+<div class="tl-item" data-reveal><span class="dot"><i class="fa-solid fa-check"></i></span><small>Step 01</small><h3>Curated, not bulk-bought</h3><p>We select a small run of each design — fabric weight, pile direction, embroidery density and colour depth are checked before we commit to a single piece.</p></div>
+<div class="tl-item" data-reveal data-delay=".08"><span class="dot"><i class="fa-solid fa-check"></i></span><small>Step 02</small><h3>Hand-finished detailing</h3><p>Necklines, sleeves and hems get the finishing pass — zari and thread work, pearl and tassel setting, and the fall of the dupatta.</p></div>
+<div class="tl-item" data-reveal data-delay=".16"><span class="dot"><i class="fa-solid fa-check"></i></span><small>Step 03</small><h3>Checked &amp; photographed</h3><p>Every set is inspected in daylight and photographed as it actually is. Ask on WhatsApp and we'll send you the real photos and a video of your exact piece.</p></div>
+<div class="tl-item" data-reveal data-delay=".24"><span class="dot"><i class="fa-solid fa-check"></i></span><small>Step 04</small><h3>Packed &amp; shipped free</h3><p>Folded carefully, packed to survive the journey, and handed to the courier with tracking shared to you. Delivery is free to every state in India.</p></div>
+</div>
+</div></section>
+
+<section id="values" class="blush"><div class="wrap">
+<span class="eyebrow" data-reveal>What we stand for</span>
+<h2 class="sec-title" data-reveal>Four things we <em>never trade</em></h2>
+<div class="val-grid">
+<div class="val" data-reveal><i class="fa-solid fa-gem"></i><h3>Quality first</h3><p>Fabric weight and stitching over everything else. If a piece fails the check, it never reaches the feed.</p></div>
+<div class="val" data-reveal data-delay=".08"><i class="fa-solid fa-camera"></i><h3>Honest photos</h3><p>What you see is the set you get. Extra real photos and video on request, before you pay.</p></div>
+<div class="val" data-reveal data-delay=".16"><i class="fa-solid fa-comments"></i><h3>Real replies</h3><p>A person answers your DM — about size, fabric, price or delivery. No bots, no scripted runaround.</p></div>
+<div class="val" data-reveal data-delay=".24"><i class="fa-solid fa-truck-fast"></i><h3>Free delivery</h3><p>Shipping is on us, everywhere in India. No surprise charges added at the end.</p></div>
+</div>
+</div></section>
+
+<section id="promise"><div class="wrap promise">
+<div>
+<span class="eyebrow" data-reveal>Our promise</span>
+<h2 class="sec-title" data-reveal>What you can <em>hold us to</em></h2>
+<div class="check-list">
+<div class="check" data-reveal><i class="fa-solid fa-circle-check"></i><div><b>Real photos before shipping</b><span>Ask and we'll send your exact piece on WhatsApp.</span></div></div>
+<div class="check" data-reveal data-delay=".06"><i class="fa-solid fa-circle-check"></i><div><b>Price and offer, clearly stated</b><span>Today's price and running discount shared personally on DM — no hidden charges.</span></div></div>
+<div class="check" data-reveal data-delay=".12"><i class="fa-solid fa-circle-check"></i><div><b>Free delivery, all of India</b><span>Typically 5–8 working days, with tracking shared.</span></div></div>
+<div class="check" data-reveal data-delay=".18"><i class="fa-solid fa-circle-check"></i><div><b>Help if the fit is off</b><span>Message within 48 hours with an unboxing video and we'll work it out with you.</span></div></div>
+</div>
+</div>
+<div class="story-media" data-reveal data-delay=".1" style="aspect-ratio:1/1">
+<img src="assets/img/teal.jpg" alt="Close detail of hand-finished gold embroidery on teal velvet" loading="lazy">
+<span class="story-tag"><i class="fa-solid fa-heart"></i> Finished by hand</span>
+</div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<span class="eyebrow" data-reveal>From the workspace</span>
+<h2 class="sec-title" data-reveal>The <em>everyday</em> behind the feed</h2>
+<p class="sec-sub" data-reveal>Folding, checking, packing, posting. Tap any frame to see more on Instagram.</p>
+<div class="gal">
+<a class="tilt" data-ig href="https://www.instagram.com/p/DfifF0Ik2ST/" target="_blank" rel="noopener" data-reveal><img id="g1" src="assets/img/studio-1.jpg" alt="Folded velvet suit sets stacked on the studio table" loading="lazy"><figcaption>The stack · curated runs</figcaption></a>
+<a class="tilt" data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener" data-reveal data-delay=".06"><img id="g2" src="assets/img/studio-2.jpg" alt="Hands checking embroidery on a velvet neckline" loading="lazy"><figcaption>The check · piece by piece</figcaption></a>
+<a class="tilt" data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener" data-reveal data-delay=".12"><img id="g3" src="assets/img/studio-3.jpg" alt="Parcels packed and ready to ship across India" loading="lazy"><figcaption>The pack · ready to ship</figcaption></a>
+<a class="tilt" data-ig href="https://www.instagram.com/p/Df8vKBEsN4X/" target="_blank" rel="noopener" data-reveal data-delay=".18"><img src="assets/img/wine.jpg" alt="Wine velvet sharara set from the current edit" loading="lazy"><figcaption>The edit · this season</figcaption></a>
+</div>
+</div></section>
+
+<section id="numbers" class="blush"><div class="wrap nums">
+<div class="num" data-reveal><b><span data-count="79" data-suffix="+">0</span></b><span>Designs curated</span></div>
+<div class="num" data-reveal data-delay=".08"><b><span data-count="1000" data-suffix="+">0</span></b><span>Orders delivered</span></div>
+<div class="num" data-reveal data-delay=".16"><b><span data-count="28">0</span></b><span>States served</span></div>
+<div class="num" data-reveal data-delay=".24"><b><span data-count="49" data-decimal="1">0</span>★</b><span>Rating on DMs</span></div>
+</div></section>
+
+<section id="talk"><div class="wrap">
+<span class="eyebrow" data-reveal>Come say hello</span>
+<h2 class="sec-title" data-reveal>Tell us the occasion.<br><em>We'll find the outfit.</em></h2>
+<p class="sec-sub" data-reveal>Wedding, festival, office or just a Tuesday you want to feel good on — send us a message and we'll curate three options for you.</p>
+<div class="cta-row" data-reveal>
+<a class="btn btn-wa magnetic" data-wa="Hi! Please style me. My occasion is: " href="https://wa.me/918544725903" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Get Styled on WhatsApp</a>
+<a class="btn btn-pink magnetic" data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> DM on Instagram</a>
+<a class="btn btn-ghost magnetic" href="index.html#quiz"><i class="fa-solid fa-wand-magic-sparkles"></i> Try the Style Finder</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot-grid">
+<div><h4>Hridya Collection</h4><p>Hand-finished velvet ethnic wear from Nurpur, Kangra (H.P.) — curated one piece at a time, delivered free across India. ✦ Fashions you define.</p>
+<div class="foot-social"><a data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a data-wa href="https://wa.me/918544725903" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a data-yt href="https://youtube.com/@hridyacollection" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a data-fb href="https://www.facebook.com/share/14zmB346dah/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></div></div>
+<div><h4>Explore</h4><ul class="foot-links"><li><a href="index.html#collections">Collections</a></li><li><a href="index.html#bestsellers">Bestsellers</a></li><li><a href="index.html#wheel">3D Showroom</a></li><li><a href="index.html#quiz">Style Finder</a></li><li><a href="index.html#tape">Lookbook</a></li><li><a href="about.html">About &amp; Story</a></li></ul></div>
+<div><h4>Reach Us</h4><ul class="foot-links"><li><a data-tel href="tel:+918544725903"><span class="phone-display">+91 85447 25903</span></a></li><li><a data-wa href="https://wa.me/918544725903" target="_blank" rel="noopener">WhatsApp Order Line ↗</a></li><li><a data-ig href="https://www.instagram.com/collectionhridya/" target="_blank" rel="noopener">@collectionhridya ↗</a></li><li><a data-yt href="https://youtube.com/@hridyacollection" target="_blank" rel="noopener">YouTube ↗</a></li><li>Nurpur, Kangra (H.P.), India</li></ul></div>
+</div>
+<div class="wrap foot-bottom"><span>© <span id="year">2026</span> Hridya Collection · All rights reserved</span><span><a href="index.html" style="color:var(--pink-soft)">← Back to the showroom</a></span></div>
+</footer>
+
+<a class="wa-float" data-wa="Hi! I just read your About page" href="https://wa.me/918544725903" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<button id="shadeBtn" aria-label="Change pink shade"><i class="fa-solid fa-palette"></i></button>
+<div id="shadePanel"><small>Pick your pink ✦</small></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script>
+const CONFIG={phone:"918544725903",phoneDisplay:"+91 85447 25903",waText:"Hi Hridya Collection! ✦ I saw your website. ",instagram:"https://www.instagram.com/collectionhridya/",youtube:"https://youtube.com/@hridyacollection",facebook:"https://www.facebook.com/share/14zmB346dah/?mibextid=wwXIfr"};
+const SHADES=[{n:"Rani",c:"#FF2E7E",d:"#C2185B"},{n:"Fuchsia",c:"#D6219C",d:"#9C1470"},{n:"Coral",c:"#FF6F91",d:"#D94F70"},{n:"Berry",c:"#B03060",d:"#7A1F44"}];
+(function(){
+"use strict";
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(pointer: fine)').matches;
+gsap.registerPlugin(ScrollTrigger);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-wa]').forEach(a=>a.href='https://wa.me/'+CONFIG.phone+'?text='+encodeURIComponent(CONFIG.waText+(a.dataset.wa||'')));
+$$('[data-tel]').forEach(a=>a.href='tel:+'+CONFIG.phone);
+$$('[data-ig]').forEach(a=>{if(!a.dataset.ig)a.href=CONFIG.instagram;});
+$$('[data-yt]').forEach(a=>a.href=CONFIG.youtube);
+$$('[data-fb]').forEach(a=>a.href=CONFIG.facebook);
+$$('.phone-display').forEach(el=>el.textContent=CONFIG.phoneDisplay);
+$('#year').textContent=new Date().getFullYear();
+/* graceful image fallbacks: missing studio photos fall back to product shots */
+const fb={'founderImg':'assets/img/wine.jpg','g1':'assets/img/teal.jpg','g2':'assets/img/black.jpg','g3':'assets/img/navy.jpg'};
+Object.keys(fb).forEach(id=>{const im=document.getElementById(id);if(!im)return;
+im.addEventListener('error',()=>{if(im.dataset.fb)return;im.dataset.fb='1';im.src=fb[id];},{once:false});});
+/* smooth scroll */
+let lenis=null;
+if(!RM&&window.Lenis){lenis=new Lenis({duration:1.15,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);}
+function goTo(sel){const el=$(sel);if(!el)return;lenis?lenis.scrollTo(el,{offset:-90,duration:1.3}):el.scrollIntoView({behavior:'smooth'});}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');if(h.length>1&&$(h)){e.preventDefault();closeMenu();goTo(h);}});
+/* reveals + progress + header */
+if(!RM)$$('[data-reveal]').forEach(el=>gsap.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',delay:+(el.dataset.delay||0),scrollTrigger:{trigger:el,start:'top 92%'}}));
+const header=$('#header'),toTop=$('#toTop'),prog=$('#progress');
+ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{prog.style.transform='scaleX('+s.progress+')';header.classList.toggle('scrolled',s.scroll()>50);toTop.classList.toggle('show',s.scroll()>700);}});
+toTop.addEventListener('click',()=>goTo('#top'));
+/* timeline fill */
+const tl=$('#tl'),fill=$('#tlFill');
+if(tl&&fill){ScrollTrigger.create({trigger:tl,start:'top 70%',end:'bottom 80%',scrub:.6,
+onUpdate:s=>{fill.style.height=(s.progress*(tl.offsetHeight-16))+'px';}});}
+/* portrait parallax */
+if(!RM&&FINE){const fr=$('.portrait .frame');
+if(fr){const qx=gsap.quickTo(fr,'x',{duration:.8,ease:'power3'}),qy=gsap.quickTo(fr,'y',{duration:.8,ease:'power3'});
+$('#top').addEventListener('pointermove',e=>{const b=e.currentTarget.getBoundingClientRect();
+qx(((e.clientX-b.left)/b.width-.5)*22);qy(((e.clientY-b.top)/b.height-.5)*16);});}}
+/* gallery tilt */
+if(FINE&&!RM)$$('.tilt').forEach(c=>{
+c.addEventListener('pointermove',e=>{const b=c.getBoundingClientRect();
+gsap.to(c,{rotationY:((e.clientX-b.left)/b.width-.5)*14,rotationX:-((e.clientY-b.top)/b.height-.5)*12,transformPerspective:900,duration:.5,ease:'power2.out'});});
+c.addEventListener('pointerleave',()=>gsap.to(c,{rotationX:0,rotationY:0,duration:.9,ease:'elastic.out(1,.5)'}));});
+/* counters */
+$$('[data-count]').forEach(el=>{const end=+el.dataset.count,dec=+(el.dataset.decimal||0),suf=el.dataset.suffix||'';const o={v:0};
+ScrollTrigger.create({trigger:el,start:'top 94%',once:true,onEnter:()=>gsap.to(o,{v:end,duration:1.8,ease:'power1.out',onUpdate:()=>{el.textContent=(dec?(o.v/10).toFixed(1):Math.round(o.v).toLocaleString('en-IN'))+suf;}})});});
+/* lazy video */
+const vio=new IntersectionObserver(es=>es.forEach(en=>{en.isIntersecting?en.target.play().catch(()=>{}):en.target.pause();}),{threshold:.15});
+$$('video[data-lazy]').forEach(v=>vio.observe(v));
+/* menu */
+const burger=$('#burger'),menu=$('#mobileMenu');
+function closeMenu(){menu.classList.remove('open');burger.innerHTML='<i class="fa-solid fa-bars"></i>';if(lenis)lenis.start();}
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.innerHTML=o?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>';if(lenis){o?lenis.stop():lenis.start();}});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();$('#shadePanel').classList.remove('open');}});
+/* shades (shared with the main page) */
+const panel=$('#shadePanel');
+SHADES.forEach((s,i)=>{const b=document.createElement('button');b.style.background=s.c;b.title=s.n;b.setAttribute('aria-label','Pink shade '+s.n);
+b.addEventListener('click',()=>applyShade(i));panel.appendChild(b);});
+function applyShade(i){const s=SHADES[i]||SHADES[0];
+document.documentElement.style.setProperty('--pink',s.c);document.documentElement.style.setProperty('--pink-deep',s.d);
+try{localStorage.setItem('hc_shade',i);}catch(e){}
+$$('#shadePanel button').forEach((b,j)=>b.classList.toggle('on',j===i));}
+$('#shadeBtn').addEventListener('click',()=>panel.classList.toggle('open'));
+let saved=0;try{saved=+(localStorage.getItem('hc_shade')||0);}catch(e){}
+applyShade(saved);
+/* cursor + magnetic */
+if(FINE&&!RM){const dot=$('.cursor-dot'),ring=$('.cursor-ring');
+gsap.set([dot,ring],{xPercent:-50,yPercent:-50});
+const dx=gsap.quickTo(dot,'x',{duration:.1,ease:'power2'}),dy=gsap.quickTo(dot,'y',{duration:.1,ease:'power2'});
+const rx=gsap.quickTo(ring,'x',{duration:.4,ease:'power3'}),ry=gsap.quickTo(ring,'y',{duration:.4,ease:'power3'});
+addEventListener('pointermove',e=>{dx(e.clientX);dy(e.clientY);rx(e.clientX);ry(e.clientY);});
+document.addEventListener('pointerover',e=>ring.classList.toggle('grow',!!e.target.closest('a,button,.tilt')));
+$$('.magnetic').forEach(el=>{el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect();gsap.to(el,{x:(e.clientX-b.left-b.width/2)*.22,y:(e.clientY-b.top-b.height/2)*.3,duration:.4});});
+el.addEventListener('pointerleave',()=>gsap.to(el,{x:0,y:0,duration:.6,ease:'elastic.out(1,.4)'}));});}
+})();
+</script>
+</body>
+</html>
